@@ -1,0 +1,45 @@
+body {
+    font-family: Arial,  sans-serif;
+    font-size: 15px;
+    background-color: #5988FF;
+    color: #FFFFFF;
+}
+h1 {
+    color: #FD98FB;
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+
+#img {
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+  animation: color-change 3s infinite;
+}
+
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+
+.imgspin {
+    /* animation: spin 2s infinite; */
+    animation: 1s linear 0s normal none infinite running mgspin;
+    -webkit-animation: 1s linear 0s normal none infinite running mgspin;
+    width: 100px;
+}
+
+@keyframes mgspin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
